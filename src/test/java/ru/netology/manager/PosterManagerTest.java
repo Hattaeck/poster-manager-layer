@@ -3,7 +3,6 @@ package ru.netology.manager;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
-import ru.netology.PosterManager;
 import ru.netology.domain.Movie;
 import ru.netology.repository.AfishaRepository;
 

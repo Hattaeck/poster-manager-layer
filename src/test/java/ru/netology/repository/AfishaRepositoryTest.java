@@ -1,6 +1,5 @@
 package ru.netology.repository;
 
-
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import ru.netology.domain.Movie;
@@ -55,5 +54,3 @@ public class AfishaRepositoryTest {
         });
     }
 }
-
-//комент для пул реквеста тест
